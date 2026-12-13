@@ -1,0 +1,14 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.34,<1
+SQLAlchemy>=2.0,<2.1
+pydantic>=2.10,<3
+Pillow>=11,<13
+httpx>=0.28,<1
+pytest>=8,<10
+numpy>=1.24,<3
+opencv-python-headless>=4.8,<5
+networkx>=3,<4
+shapely>=2,<3
+astral>=3.2,<4
+python-multipart>=0.0.18,<1
+fpdf2>=2.8,<3

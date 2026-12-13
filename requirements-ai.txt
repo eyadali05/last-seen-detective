@@ -1,0 +1,6 @@
+-r requirements.txt
+# Optional; install only for the enhanced synthetic exercise.
+ultralytics>=8.3,<9
+open-clip-torch>=2.26,<4
+easyocr>=1.7,<2
+osmnx>=2,<3
